@@ -1,6 +1,7 @@
 Welcome to the NatCatFireResearch wiki!
 
-Research Papers
+**Research Papers**
+
 | FileName | Document Tittle | Comment |
 | --- | --- | --- |
 | `forestfireecologicalarticle.pdf` | Towards an establishment of a wildfire risk system in a Mediterranean country | Research Paper |
