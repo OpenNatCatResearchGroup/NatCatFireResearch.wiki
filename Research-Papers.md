@@ -1,5 +1,6 @@
 **Research Papers**
-Page reflects the documents stored in the folder ResearchPapers
+Working pages for all uploads to the project, marked with **X** means it's also included in the research paper at the end of the project.
+This Page reflects the documents stored in the folder ResearchPapers
 
 | Used | FileName | Document Title | Comment |
 | --- | --- | --- | --- |
