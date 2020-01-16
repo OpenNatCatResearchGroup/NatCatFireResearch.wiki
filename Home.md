@@ -1,9 +1,1 @@
 Welcome to the NatCatFireResearch wiki!
-
-**Research Papers**
-
-| FileName | Document Tittle | Comment |
-| --- | --- | --- |
-| `forestfireecologicalarticle.pdf` | Towards an establishment of a wildfire risk system in a Mediterranean country | Research Paper |
-| `GlobalPredictiveWildfireModel_20170419.pdf` | GLOBAL PREDICTIVE WILDFIRE MODEL A Temporal–Spatial GIS Based Risk Analysis Using Data Driven Fuzzy Logic Functions | Master Thesis |
-
